@@ -1,4 +1,7 @@
+# robots.txt for Qarat Interior Decorator (https://qaratinteriordecorator.com)
+# Allows standard search engines and AI search/discovery crawlers.
+
 User-agent: *
 Allow: /
 
-Sitemap: https://qarat.vercel.app/sitemap.xml
+Sitemap: https://qaratinteriordecorator.com/sitemap.xml

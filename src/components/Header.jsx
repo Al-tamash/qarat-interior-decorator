@@ -42,13 +42,13 @@ const Header = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="desktop-nav">
+          <nav className="desktop-nav" aria-label="Main navigation">
             <Link to="/" className="nav-link">Home</Link>
             
             <div className="dropdown-container">
-              <span className="dropdown-toggle">
+              <Link to="/interior-work" className="dropdown-toggle" style={{ textDecoration: 'none', color: 'inherit' }}>
                 Interior Work <ChevronDown size={14} />
-              </span>
+              </Link>
               <div className="dropdown-menu">
                 <Link to="/interior-work/ceiling-work" className="dropdown-item">Ceiling &amp; Partition Work</Link>
                 <Link to="/interior-work/wall-decorative-work" className="dropdown-item">Wall &amp; Decorative Work</Link>
@@ -58,9 +58,9 @@ const Header = () => {
             </div>
 
             <div className="dropdown-container">
-              <span className="dropdown-toggle">
+              <Link to="/material-supply" className="dropdown-toggle" style={{ textDecoration: 'none', color: 'inherit' }}>
                 Material Supply <ChevronDown size={14} />
-              </span>
+              </Link>
               <div className="dropdown-menu">
                 <Link to="/material-supply/gypsum-boards-ceiling-materials" className="dropdown-item">Gypsum Boards &amp; Plaster</Link>
                 <Link to="/material-supply/framing-hardware" className="dropdown-item">Ceiling Framing &amp; Hardware</Link>
@@ -76,7 +76,7 @@ const Header = () => {
           </nav>
 
           {/* Mobile Toggle */}
-          <button className="mobile-menu-btn" onClick={toggleMobileMenu}>
+          <button className="mobile-menu-btn" onClick={toggleMobileMenu} aria-label="Open navigation menu" aria-expanded={mobileOpen}>
             <Menu size={24} />
           </button>
         </div>
@@ -89,7 +89,7 @@ const Header = () => {
           <Link to="/" onClick={closeMobileMenu} style={{ textDecoration: 'none', color: '#24211E' }}>
             <QaratLogo size="sm" />
           </Link>
-          <button className="mobile-close-btn" onClick={closeMobileMenu} style={{ float: 'none', margin: 0, padding: '4px' }}>
+          <button className="mobile-close-btn" onClick={closeMobileMenu} aria-label="Close navigation menu" style={{ float: 'none', margin: 0, padding: '4px' }}>
             <X size={24} />
           </button>
         </div>

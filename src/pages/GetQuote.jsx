@@ -45,21 +45,21 @@ const GetQuote = () => {
         <div style={{ maxWidth: '600px', margin: '0 auto', background: 'white', padding: '40px', borderRadius: '8px', boxShadow: 'var(--shadow-md)' }}>
           <form onSubmit={handleSubmit}>
             <div style={{ marginBottom: '20px' }}>
-              <label style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}>Name</label>
-              <input type="text" name="name" value={formData.name} onChange={handleChange} required placeholder="Your full name" style={{ width: '100%', padding: '12px', border: '1px solid #E2E8F0', borderRadius: '4px' }} />
+              <label htmlFor="quote-name" style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}>Name</label>
+              <input id="quote-name" type="text" name="name" value={formData.name} onChange={handleChange} required placeholder="Your full name" style={{ width: '100%', padding: '12px', border: '1px solid #E2E8F0', borderRadius: '4px' }} />
             </div>
             
             <div style={{ marginBottom: '20px' }}>
-              <label style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}>Phone Number</label>
-              <input type="tel" name="phone" value={formData.phone} onChange={handleChange} required placeholder="+91" style={{ width: '100%', padding: '12px', border: '1px solid #E2E8F0', borderRadius: '4px' }} />
+              <label htmlFor="quote-phone" style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}>Phone Number</label>
+              <input id="quote-phone" type="tel" name="phone" value={formData.phone} onChange={handleChange} required placeholder="+91" style={{ width: '100%', padding: '12px', border: '1px solid #E2E8F0', borderRadius: '4px' }} />
             </div>
 
             <div style={{ marginBottom: '20px' }}>
-              <label style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}>Requirement Type</label>
-              <select name="requirement" value={formData.requirement} onChange={handleChange} style={{ width: '100%', padding: '12px', border: '1px solid #E2E8F0', borderRadius: '4px', backgroundColor: 'white' }}>
+              <label htmlFor="quote-requirement" style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}>Requirement Type</label>
+              <select id="quote-requirement" name="requirement" value={formData.requirement} onChange={handleChange} style={{ width: '100%', padding: '12px', border: '1px solid #E2E8F0', borderRadius: '4px', backgroundColor: 'white' }}>
                 <option>Interior Work - Ceiling Work</option>
-                <option>Interior Work - Wall & Decorative Work</option>
-                <option>Interior Work - Modular Kitchen & Furniture</option>
+                <option>Interior Work - Wall &amp; Decorative Work</option>
+                <option>Interior Work - Modular Kitchen &amp; Furniture</option>
                 <option>Material Supply - Gypsum Boards</option>
                 <option>Material Supply - Panels</option>
                 <option>Material Supply - PVC TV Unit</option>
@@ -68,8 +68,8 @@ const GetQuote = () => {
             </div>
 
             <div style={{ marginBottom: '30px' }}>
-              <label style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}>Message (Optional)</label>
-              <textarea name="message" value={formData.message} onChange={handleChange} rows="4" placeholder="Tell us more about your project..." style={{ width: '100%', padding: '12px', border: '1px solid #E2E8F0', borderRadius: '4px' }}></textarea>
+              <label htmlFor="quote-message" style={{ display: 'block', marginBottom: '8px', fontWeight: '500' }}>Message (Optional)</label>
+              <textarea id="quote-message" name="message" value={formData.message} onChange={handleChange} rows="4" placeholder="Tell us more about your project..." style={{ width: '100%', padding: '12px', border: '1px solid #E2E8F0', borderRadius: '4px' }}></textarea>
             </div>
 
             <button type="submit" className="btn-primary" style={{ width: '100%', padding: '15px', fontSize: '1.1rem' }}>Request a Quote</button>

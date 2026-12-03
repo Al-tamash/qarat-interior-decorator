@@ -6,6 +6,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import WhatsAppWidget from './components/WhatsAppWidget';
 import ScrollToTop from './components/ScrollToTop';
+import SeoHead from './components/SeoHead';
 
 // Lazy-loaded Pages for code-splitting
 const Home = lazy(() => import('./pages/Home'));
@@ -24,6 +25,7 @@ const Decorative = lazy(() => import('./pages/Decorative'));
 const Projects = lazy(() => import('./pages/Projects'));
 const About = lazy(() => import('./pages/About'));
 const GetQuote = lazy(() => import('./pages/GetQuote'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
 const PageLoader = () => (
   <div style={{ minHeight: '60vh', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -61,6 +63,7 @@ const Layout = () => (
 function App() {
   return (
     <BrowserRouter>
+      <SeoHead />
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Layout />}>
@@ -85,6 +88,7 @@ function App() {
           <Route path="projects" element={<Projects />} />
           <Route path="about" element={<About />} />
           <Route path="get-quote" element={<GetQuote />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BrowserRouter>

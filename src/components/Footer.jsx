@@ -71,15 +71,6 @@ const Footer = () => {
               <p className="footer-contact-phone" style={{ marginTop: '12px', fontSize: '0.9rem', color: '#D8D2CA' }}>
                 <a href="tel:09336411421" itemProp="telephone" style={{ color: 'inherit', textDecoration: 'none' }}>09336411421</a> / <a href="tel:09044903338" itemProp="telephone" style={{ color: 'inherit', textDecoration: 'none' }}>9044903338</a>
               </p>
-
-              
-              <div style={{ display: 'none' }}>
-                <a href="https://www.facebook.com/qarat" itemProp="sameAs">Facebook</a>
-                <a href="https://twitter.com/qarat" itemProp="sameAs">X</a>
-                <a href="https://www.instagram.com/qarat" itemProp="sameAs">Instagram</a>
-                <a href="https://www.linkedin.com/company/qarat" itemProp="sameAs">LinkedIn</a>
-                <a href="https://www.youtube.com/qarat" itemProp="sameAs">YouTube</a>
-              </div>
             </div>
 
           </div>
